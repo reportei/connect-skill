@@ -1,6 +1,17 @@
 ---
 name: reportei-connect
 description: Build integrations with the Reportei Connect API in a product's codebase. Covers creating customers, opening integration sessions so end customers connect their social media, ads, analytics, CRM and e-commerce accounts, reading normalized metrics, publishing posts, uploading media, managing ad campaigns, running toolkit tools, calling the LLM gateway and receiving webhooks. Use when writing, reviewing or debugging code that calls connect.reportei.com, reads CONNECT_API_KEY or sends the x-customer-token header, or when the user wants client reports, social media metrics or ad data in their product through Reportei Connect.
+metadata:
+  openclaw:
+    primaryEnv: CONNECT_API_KEY
+    homepage: https://developers.reportei.com/en/connect
+    envVars:
+      - name: CONNECT_API_KEY
+        required: false
+        description: Reportei Connect API key. Needed to call the API; the skill explains how to get one.
+      - name: CONNECT_API_URL
+        required: false
+        description: Base URL of the API. Defaults to https://connect.reportei.com/api.
 ---
 
 # Reportei Connect
