@@ -38,7 +38,7 @@
 - Each `metrics[].id` must be a uuid: keep the catalog's or generate one per item. The response is `{"data": {"<id>": <result>}}`, and the shape of each result depends on its `component`.
 - Up to 50 items per request, 15 on trial and free plans. Split larger reads into several requests.
 - Trial and free plans read at most 62 days back: an older `start` answers `422 trial_history_limit`, and more than 15 items answer `422 trial_metrics_limit`.
-- `422 integration_expired` means the connection expired: ask the customer to reconnect through a new session. `422 integration_revoked` means it is revoked: set it back to `active` to read again.
+- `422 integration_expired` means the connection expired: ask the customer to reconnect through a new session. `422 integration_revoked` means the connection was paused or the customer withdrew access. Never reactivate it on your own: set it back to `active` only when your product paused it and the customer still wants it connected. If the customer withdrew access, ask them to reconnect through a new session.
 - 400 means the collection failed, and `message` is the only detail. Log it.
 - The request stays open while Connect collects. For long periods or many metrics, read asynchronously.
 
