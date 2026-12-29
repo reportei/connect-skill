@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "reportei-connect",
+  "displayName": "Reportei Connect",
+  "version": "1.0.0",
+  "description": "Official Reportei Connect skill and MCP server: connect your SaaS or AI agent to your customers' accounts to read metrics, publish posts and manage ads.",
+  "author": {
+    "name": "Reportei",
+    "email": "dev@reportei.com",
+    "url": "https://reportei.com"
+  },
+  "homepage": "https://developers.reportei.com/en/connect",
+  "repository": "https://github.com/reportei/connect-skill",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "marketing",
+    "metrics",
+    "ads",
+    "analytics",
+    "oauth",
+    "mcp"
+  ]
+}
