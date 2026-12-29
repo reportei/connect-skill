@@ -12,6 +12,8 @@
   "homepage": "https://developers.reportei.com/en/connect",
   "repository": "https://github.com/reportei/connect-skill",
   "license": "MIT",
+  "privacyPolicyUrl": "https://reportei.com/en/privacy-policy-reportei/",
+  "termsOfServiceUrl": "https://app.connect.reportei.com/legal/terms?lang=en",
   "keywords": [
     "social-media",
     "marketing",

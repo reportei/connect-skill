@@ -38,6 +38,7 @@ Everything created in ads starts paused, and turning it on asks for your confirm
 - [SDKs for Node.js, Python, PHP and Go](https://github.com/reportei/connect-sdk)
 - [OpenAPI](https://connect.reportei.com/openapi.json) and [llms.txt](https://connect.reportei.com/llms.txt)
 - [Create a free account](https://app.connect.reportei.com)
+- [Terms of use](https://app.connect.reportei.com/legal/terms?lang=en) and [privacy policy](https://reportei.com/en/privacy-policy-reportei/)
 
 The files in `skills/` are copied every day from [developers.reportei.com](https://developers.reportei.com/.well-known/skills/reportei-connect/SKILL.md), so changes made here are overwritten. To report a problem, open an issue.
 
