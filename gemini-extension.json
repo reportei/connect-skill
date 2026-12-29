@@ -4,7 +4,8 @@
   "description": "Official Reportei Connect skill and MCP server: connect your SaaS or AI agent to your customers' accounts to read metrics, publish posts and manage ads.",
   "mcpServers": {
     "reportei-connect": {
-      "httpUrl": "https://connect.reportei.com/mcp/v1"
+      "type": "http",
+      "url": "https://connect.reportei.com/mcp/v1"
     }
   }
 }
