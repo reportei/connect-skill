@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "reportei-connect",
+  "version": "1.0.0",
+  "description": "Connect your customers' marketing accounts and read metrics, publish posts, manage ads and run actions in other apps through Reportei Connect's hosted MCP server.",
+  "author": {
+    "name": "Reportei",
+    "email": "dev@reportei.com",
+    "url": "https://reportei.com"
+  },
+  "homepage": "https://developers.reportei.com/en/connect/mcp",
+  "repository": "https://github.com/reportei/connect-skill",
+  "license": "MIT",
+  "keywords": ["social-media", "marketing", "metrics", "ads", "analytics", "oauth", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "reportei-connect": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
