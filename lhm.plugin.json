@@ -1,0 +1,198 @@
+{
+  "identifier": "reportei-connect",
+  "name": "Reportei Connect",
+  "version": "1.0.0",
+  "description": "A single MCP server to manage ads, posts and metrics for multiple clients, each with their own accounts. Connect Instagram, Facebook, TikTok, LinkedIn, Google Ads and more, then read metrics, publish posts and run ads from your AI assistant.",
+  "author": "Reportei",
+  "authorUrl": "https://github.com/reportei",
+  "category": "business",
+  "homepage": "https://developers.reportei.com/en/connect",
+  "cloudEndpoint": "https://connect.reportei.com/mcp/v1",
+  "icon": "https://raw.githubusercontent.com/reportei/connect-skill/main/assets/icon.png",
+  "tags": [
+    "social-media",
+    "marketing",
+    "metrics",
+    "ads",
+    "analytics",
+    "oauth",
+    "mcp"
+  ],
+  "localizations": [
+    {
+      "locale": "pt-BR",
+      "name": "Reportei Connect",
+      "description": "Um único servidor MCP para gerenciar os anúncios, os posts e as métricas de vários clientes, cada um com as próprias contas. Conecte Instagram, Facebook, TikTok, LinkedIn, Google Ads e outras plataformas, leia métricas, publique posts e gerencie anúncios pelo seu assistente de IA."
+    }
+  ],
+  "tools": [
+    {
+      "name": "connect_get_account",
+      "description": "Shows the account's plan, its limits and how much is used."
+    },
+    {
+      "name": "connect_search_catalog",
+      "description": "Searches the platforms, metrics and toolkits of the catalog; each metric comes ready to request."
+    },
+    {
+      "name": "connect_list_customers",
+      "description": "Lists the account's customers and, if asked, their connections."
+    },
+    {
+      "name": "connect_create_customer",
+      "description": "Creates a customer in the account."
+    },
+    {
+      "name": "connect_create_connection_link",
+      "description": "Generates the link for the customer to connect their accounts; if you name the platform, the link shows only that one."
+    },
+    {
+      "name": "connect_list_connections",
+      "description": "Lists the accounts a customer connected and their status."
+    },
+    {
+      "name": "connect_create_credential_link",
+      "description": "Delivers the API key or a customer token outside the conversation."
+    },
+    {
+      "name": "connect_update_customer",
+      "description": "Renames a customer."
+    },
+    {
+      "name": "connect_delete_customer",
+      "description": "Deletes a customer and their connections."
+    },
+    {
+      "name": "connect_update_connection",
+      "description": "Changes a connection's status or the tools it allows."
+    },
+    {
+      "name": "connect_delete_connection",
+      "description": "Removes a toolkit connection."
+    },
+    {
+      "name": "connect_request_metrics",
+      "description": "Requests the metrics of a connection for a period, with only the reference_key of each one."
+    },
+    {
+      "name": "connect_get_metrics_result",
+      "description": "Gets the result of a metrics request, with the ad account's currency, and the next step for the ones that came back with an error."
+    },
+    {
+      "name": "connect_list_posts",
+      "description": "Lists a customer's posts and their publishing status."
+    },
+    {
+      "name": "connect_list_merchant_posts",
+      "description": "Lists the posts of every customer of the account."
+    },
+    {
+      "name": "connect_get_post_options",
+      "description": "Reads from the network what a post needs, such as boards and categories."
+    },
+    {
+      "name": "connect_create_post",
+      "description": "Builds the post with you and publishes it only after your yes; the publishing goes into the queue."
+    },
+    {
+      "name": "connect_create_pinterest_board",
+      "description": "Creates a Pinterest board."
+    },
+    {
+      "name": "connect_create_pinterest_section",
+      "description": "Creates a section in a Pinterest board."
+    },
+    {
+      "name": "connect_list_media",
+      "description": "Lists a customer's uploaded media."
+    },
+    {
+      "name": "connect_list_merchant_media",
+      "description": "Lists the media of every customer of the account."
+    },
+    {
+      "name": "connect_prepare_media_upload",
+      "description": "Prepares the upload of a local file with a single-use command."
+    },
+    {
+      "name": "connect_list_ads",
+      "description": "Lists the campaigns, ad sets and ads Connect created or changed, or reads the ad account live."
+    },
+    {
+      "name": "connect_list_merchant_ads",
+      "description": "Lists the campaigns, ad sets and ads Connect created or changed, across every customer."
+    },
+    {
+      "name": "connect_get_ads_options",
+      "description": "Shows what an ad needs before it is created."
+    },
+    {
+      "name": "connect_validate_ads",
+      "description": "Checks an ad on the ad account, without creating anything, and says what is left for you to decide."
+    },
+    {
+      "name": "connect_create_ads",
+      "description": "Creates a campaign, ad set or ad, always paused; the ad is built with you and created only after your yes."
+    },
+    {
+      "name": "connect_duplicate_ads",
+      "description": "Copies a campaign, an ad set or an ad, always paused."
+    },
+    {
+      "name": "connect_create_ads_asset",
+      "description": "Sends an image or video to the ad account or creates a Meta conversion."
+    },
+    {
+      "name": "connect_update_ads",
+      "description": "Renames, pauses or adjusts the budget; never turns on or raises what runs."
+    },
+    {
+      "name": "connect_activate_ads",
+      "description": "Turns an ad on or raises its budget; the first call only shows the summary."
+    },
+    {
+      "name": "connect_delete_ads",
+      "description": "Deletes a campaign, an ad set or an ad."
+    },
+    {
+      "name": "connect_search_tools",
+      "description": "Searches the toolkit tools and shows how to use each one."
+    },
+    {
+      "name": "connect_execute_read_tool",
+      "description": "Runs a read tool in a connected app."
+    },
+    {
+      "name": "connect_execute_write_tool",
+      "description": "Runs a tool that changes something in a connected app."
+    },
+    {
+      "name": "connect_list_merchant_tool_executions",
+      "description": "Lists the tool executions of every customer."
+    },
+    {
+      "name": "connect_get_app_credential",
+      "description": "Tells whether the account registered its own app for a platform or toolkit."
+    },
+    {
+      "name": "connect_list_webhook_endpoints",
+      "description": "Lists the account's webhook endpoints and the latest deliveries."
+    },
+    {
+      "name": "connect_create_webhook_endpoint",
+      "description": "Registers an endpoint to receive the account's events."
+    },
+    {
+      "name": "connect_update_webhook_endpoint",
+      "description": "Changes a webhook endpoint or rotates its secret."
+    },
+    {
+      "name": "connect_delete_webhook_endpoint",
+      "description": "Deletes a webhook endpoint."
+    },
+    {
+      "name": "connect_send_webhook_delivery",
+      "description": "Sends a test event or resends a delivery."
+    }
+  ]
+}
